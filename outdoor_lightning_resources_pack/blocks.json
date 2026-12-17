@@ -1,0 +1,9 @@
+{
+	"format_version": "1.21.0",
+	"eoa:bollard_light": {
+		"sound": "metal"
+	},
+	"eoa:pole_light": {
+		"sound": "metal"
+	}  
+}

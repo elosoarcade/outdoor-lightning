@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Outdoor Lightning (B)",
+		"description": "Adds Outdoor Lightning to Bedrock by El Oso Arcade",
+		"uuid": "ea9757e0-e54e-bd12-334b-d2fec704437a",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 26, 0]
+	},
+	"metadata": {
+		"authors": ["El Oso Arcade"],
+		"license": "CC BY-NC-ND 4.0 - Outdoor Lightning MCBE Add-on",
+		"product_type": "addon",
+		"url": "https://github.com/elosoarcade/outdoor-lightning"
+	},
+	"modules": [
+		{
+			"description": "Behavior",
+			"version": [1, 0, 0],
+			"uuid": "602aedb9-f6c8-13b0-9691-cdc8f0041256",
+			"type": "data"
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "a85b2e83-6194-09ab-bc71-5160f827683c",
+			"version": [1, 0, 0]
+		}
+	]
+}
